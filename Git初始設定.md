@@ -1,2 +1,3 @@
 git config --global user.name "user_name"
+
 git config --global user.email "user_mail"
